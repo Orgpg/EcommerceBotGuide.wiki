@@ -33,4 +33,4 @@
 
 ---
 
-## 🚀 Powered by **Your Company Name**
+## *© 2024-25 premiumbypg. All rights reserved.*
