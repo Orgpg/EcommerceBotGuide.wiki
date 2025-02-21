@@ -1,6 +1,5 @@
 ## 📞 Contact Information
-- Email: [example@example.com](mailto:example@example.com)
-- Phone: +123 456 789
+- Email: [support@premiumbypg.com ](mailto:support@premiumbypg.com )
 
 ---
 
@@ -33,4 +32,4 @@
 
 ---
 
-## *© 2024-25 premiumbypg. All rights reserved.*
+### *© 2024-25 premiumbypg. All rights reserved.*
