@@ -1,7 +1,3 @@
-# _Footer
-
----
-
 ## 📞 Contact Information
 - Email: [example@example.com](mailto:example@example.com)
 - Phone: +123 456 789
